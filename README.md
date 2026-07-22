@@ -6,6 +6,8 @@
 
 [https://rfdiosuao.github.io/wechat-growth-flywheel/](https://rfdiosuao.github.io/wechat-growth-flywheel/)
 
+[中文](README.md) | [English](README.en.md)
+
 ## 主要体验
 
 - 高对比黑色视觉与电光蓝飞轮首屏
